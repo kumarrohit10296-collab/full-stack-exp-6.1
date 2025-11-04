@@ -1,0 +1,14 @@
+{
+  "name": "middleware-bearer-auth-example",
+  "version": "1.0.0",
+  "description": "Example Express app with logging and Bearer token authentication middleware",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.0.3"
+  }
+}
